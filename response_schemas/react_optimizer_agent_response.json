@@ -1,0 +1,66 @@
+{
+  "agent_name": "React Optimizer Agent",
+  "agent_id": "69a27d8599680de146f8c212",
+  "description": "Analyzes React code for optimization opportunities including component restructuring, hook consolidation, redundancy elimination, modern syntax adoption, and performance improvements. Generates optimized code with side-by-side comparison, detailed change explanations, performance metrics (line reduction, complexity), and best practice recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "original_code": "string",
+    "optimized_code": "string",
+    "metrics": {
+      "original_lines": "number",
+      "optimized_lines": "number",
+      "reduction_percentage": "number",
+      "complexity_before": "number",
+      "complexity_after": "number",
+      "optimizations_count": "number"
+    },
+    "changes": [
+      {
+        "title": "string",
+        "category": "string",
+        "summary": "string",
+        "detail": "string",
+        "before_snippet": "string",
+        "after_snippet": "string"
+      }
+    ],
+    "best_practices": [
+      {
+        "category": "string",
+        "recommendation": "string",
+        "description": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "original_code": "sample string",
+    "optimized_code": "sample string",
+    "metrics": {
+      "original_lines": 0,
+      "optimized_lines": 0,
+      "reduction_percentage": 0,
+      "complexity_before": 0,
+      "complexity_after": 0,
+      "optimizations_count": 0
+    },
+    "changes": [
+      {
+        "title": "sample string",
+        "category": "sample string",
+        "summary": "sample string",
+        "detail": "sample string",
+        "before_snippet": "sample string",
+        "after_snippet": "sample string"
+      }
+    ],
+    "best_practices": [
+      {
+        "category": "sample string",
+        "recommendation": "sample string",
+        "description": "sample string"
+      }
+    ]
+  }
+}

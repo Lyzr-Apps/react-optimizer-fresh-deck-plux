@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a27d8599680de146f8c212",
+      "name": "React Optimizer Agent",
+      "node_id": "react_optimizer_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "knowledge_base": false
+      }
+    }
+  ],
+  "workflow_created": true,
+  "total_agents": 1
+}
